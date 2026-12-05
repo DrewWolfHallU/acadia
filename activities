@@ -1,1 +1,40 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Acadia National Park</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="imageStyle.css">
+</head>
+<body style="background-color: seashell;">
+   <nav class="primary-menu">
+     <ul>
+       <li><a href="index.html">Meet Acadia</a></li>
+       <li><a href="trip.html">Plan Your Trip</a></li>
+       <li><a href="recreation.html">Activities</a></li>
+     </ul>
+   </nav>
+  <h1>What To Do</h1>
+  <h3>Before you start your adventure...</h3>
+  <h2>Eastern Mount Desert Island</h2>
+    <h3>Hiking</h3>
+    <h3>Biking</h3>
+    <h3>Quietwater Paddling</h3>
+  <h2>Western Mount Desert Island</h2>
+    <h3>Hiking</h3>
+    <h3>Biking</h3>
+    <h3>Quietwater Paddling</h3>
+  <h2>Adventures Beyond Mount Desert Island</h2>
+    <h3>Schoodic Peninsula</h3>
+      <h4>Biking</h4>
+      <h4>Hiking</h4>
+  <h2>There’s Even More to Do!</h2>
+    <h3>Sea Kayaking</h3>
+</body>
+<footer style="text-align:center; clear:both;">
+  <p style="text-align:center;"><a href="index.html">Meet Acadia</a> | <a href="trip.html">Plan Your Trip</a> | <a href="recreation.html">Activities</a> </p>
+  <br><br><br>
+  <p style="text-align:center;">Copyright &copy; - All rights reserved</p>
+</footer>
+</html>
