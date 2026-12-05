@@ -70,59 +70,85 @@ footer {
     float: left;
     margin-right: 10px;
     border-radius: 50px 50px 50px 50px;
-    padding: 5px;}
+    padding: 5px;
+    max-width: 100%;
+    height: auto;}
 
 .Parkinfall{
    float: right;
    margin-left: 10px;
-   padding: 5px;}
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .EarlyArtist{
    float: right;
    margin-left: 10px;
-   padding: 5px;}
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .Foliage{
    float: right;
    margin-left: 10px;
-   padding: 5px;}
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .Winter{
    float: left;
    margin-right: 10px;
-   padding: 5px;}
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .Highway{
    float: right;
    margin-left: 10px;
-   padding: 5px;}
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .Camper{
    float: left;
    margin-right: 10px;
-   padding: 5px;}
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .Trace{
    float: right;
    margin-left: 10px;
-   padding: 5px;}
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .EasternMount{
    float: right;
-   margin-left: 10px;
-   padding: 5px;}
+   display: block;
+   margin:auto;
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .WesternMount{
    float: right;
-   margin-left: 10px;
-   padding: 5px;}
+   margin: auto;
+   display: block;
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .Peninsula{
-   float: right;
-   margin-left: 10px;
-   padding: 5px;}
+   float: left;
+   margin-right: 10px;
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
 
 .Point{
    float: right;
    margin-left: 10px;
-   padding: 5px;}
+   padding: 5px;
+   max-width: 100%;
+   height: auto;}
