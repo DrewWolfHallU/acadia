@@ -17,6 +17,9 @@ h1 {
     text-indent: 50px;
     word-spacing: 2px;
  }
+ article {
+   background-color: #6b8e23;
+ }
 
 nav.primary-menu{
  display: flex;
