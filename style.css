@@ -63,7 +63,64 @@ footer {
   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
+th {
+	background: #e3aaaa;
+	padding: 5px 4px;
+	text-shadow: 1px 1px #fff;
+	border-right: 1px solid #c8c7c7;
+	color:#333;
+}
 
+tr:nth-child(even) {
+	background: #ebebeb;
+}
+
+tr:nth-child(odd) {
+	background: #fff;
+}
+
+td { 
+	color: #747474;
+	padding: 6px;
+	border-right: 1px solid #c8c7c7;
+	border-bottom: 1px solid #c8c7c7;
+}
+
+tfoot td{
+	background: #dbdbdb;
+	text-shadow: 1px 1px #fff;
+	color:#555;
+	font-size: .8em;
+	font-style: italic;
+}
+
+
+form{
+  background-color: #faf7ccff;
+  border: dashed 5px #6b8e23;
+  width: 50%;
+  padding: 2% 10%;
+  margin: auto; 
+}
+
+
+input[type=submit] {
+  border-radius: 15px;
+  background-color:  rgba(243, 187, 187, 1);
+  color: black;
+  border: solid;
+  padding: 8px 16px;
+  margin: 4px 2px;
+}
+
+input[type=reset] {
+  border-radius: 15px;
+  background-color:  rgba(243, 187, 187, 1);
+  color: black;
+  border: solid;
+  padding: 8px 16px;
+  margin: 4px 2px;
+}
 
 /*image styling*/
 .Acadianational{ 
