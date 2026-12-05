@@ -1,0 +1,19 @@
+h1 {
+    text-align:center;
+    color: #592608;
+    text-transform: uppercase;
+ }
+ h2 {
+    background-color: rgb(36, 73, 39);
+    font-family: Papyrus, "Brush Script MT", Monaco;
+ }
+ h3 {
+    background-color: #8f7d29;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, ;
+ }
+ p {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-indent: 50px;
+    word-spacing: 2px;
+    background-color: #B8860B;
+ }
