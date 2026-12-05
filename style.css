@@ -9,7 +9,7 @@ h1 {
  }
  h3 {
     color: #8f7d29;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
  }
  p {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
@@ -22,7 +22,7 @@ nav.primary-menu{
  display: flex;
  justify-content: space-between;
  text-align: center;
- padding: 1rem 2 rem;
+ padding: 1rem 2rem;
  border: double 2px rgb(223, 137, 56);
  background-color: rgb(221, 238, 205);
 }
@@ -40,7 +40,7 @@ nav.primary-menu{
  text-decoration: none;
  display: flex; 
  width: 100px;
- padding: 1rem 2 rem;
+ padding: 1rem 2rem;
  border: solid 0px #f00;
 }
 .primary-menu a:hover{
