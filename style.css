@@ -1,4 +1,29 @@
-
+h1 {
+    text-align:center;
+    color: #592608;
+    text-transform: uppercase;
+    font-family: Papyrus, "Brush Script MT", Monaco;
+ }
+ h2 {
+    color: rgb(4, 18, 6);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+ }
+ h3 {
+    color: #ebe5cb;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+ p {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-indent: 50px;
+    word-spacing: 2px;
+ }
+ article {
+   background-color: rgb(106, 118, 82);
+ } 
+   body {
+      background-color: #14213D;
+      color: #E5E5E5;
+    }
 
 nav.primary-menu{
  display: flex;
@@ -215,83 +240,3 @@ input[type=reset] {
    max-width: 100%;
    height: auto;}
 
-
-
-  /*      SMALL SCREENS      */
-  /* The default styles that apply to small screens */
-  body {
-    background-color: #ecf0eb;
-    color: #14250a;
-  }
-
-  article{
-    width: 90%;
-    border: solid .25vw;
-    margin: auto;
-  }
-
-  img{
-  display: block;
-  width: 90%;
-  height: 90%;
-  margin: auto;
-  }
-
-  /*      MEDIUM SCREENS.      */
-  /* On screens that are 600 wide or wider */
-  @media (min-width: 600px) {
-    body {
-      background-color: #abd1ab;
-      color: #0a0922;
-    }
-    
-    article{
-      width: 42%;
-      padding: 1%;
-      border: solid .25vw;
-      margin: 0% 2.5%;
-      float: left;
-    }
-
-    img{
-      width: 100%;
-      height: 100%;
-    }
-
-    footer{
-      clear: both;
-    }
-  }
-
-  /*      LARGE SCREENS      */
-  /* On screens that are 992px wide or wider, the background color is blue */
-
-  @media (min-width: 992px) {
-   h1 {
-    text-align:center;
-    color: #592608;
-    text-transform: uppercase;
-    font-family: Papyrus, "Brush Script MT", Monaco;
- }
- h2 {
-    color: rgb(4, 18, 6);
-    font-family: Georgia, 'Times New Roman', Times, serif;
- }
- h3 {
-    color: #ebe5cb;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
- }
- p {
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    text-indent: 50px;
-    word-spacing: 2px;
- }
- article {
-   background-color: rgb(106, 118, 82);
- } 
-   body {
-      background-color: #14213D;
-      color: #E5E5E5;
-    }
-
-   }
