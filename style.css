@@ -21,7 +21,7 @@ h1 {
 nav.primary-menu{
  display: flex;
  justify-content: space-between;
- text-align: left;
+ text-align: center;
  padding: 1rem 2rem;
  border: double 2px rgb(223, 137, 56);
  background-color: rgb(221, 238, 205);
