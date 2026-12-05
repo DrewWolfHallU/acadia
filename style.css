@@ -17,3 +17,35 @@ h1 {
     word-spacing: 2px;
     background-color: #B8860B;
  }
+nav.primary-menu{
+ width: 90%;
+ margin: auto;
+ border: double 2px #edda61ff;
+ text-align: center;
+ background-color: #6CA437;
+}
+
+.primary-menu ul{
+ margin: 2px; 
+ padding: 2px;
+ display: flex;
+ justify-content: center;
+}
+
+.primary-menu li{
+ list-style-type: none;
+}
+
+.primary-menu a{
+ color: #000;
+ text-decoration: none;
+ display: block; 
+ width: 100px;
+ padding: 8px 0px;
+ border: solid 0px #f00;
+}
+
+.primary-menu a:hover{
+ background-color: rgba(241, 245, 241, 1);
+ color: #9388d9ff;
+}
