@@ -55,3 +55,19 @@ nav.primary-menu{
 footer {
     background-image: url(images/acadiabanner.jpg);
 }
+
+
+
+/*image styling*/
+.Acadianational{ 
+    float: right;
+    margin-left: 10px;
+    border: single 5px rgb(122, 26, 15);
+    border-radius: 50px 0px 0px 50px ;
+    padding: 5px; }
+
+.PeopledLands{
+    float: left;
+    margin-right: 10px;
+    border-radius: 50px 50px 50px 50px;
+    padding: 5px;}
