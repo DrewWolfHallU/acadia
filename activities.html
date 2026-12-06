@@ -6,6 +6,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="imageStyle.css">
+  <style>
+    @media (min-width: 768px) {
+    .Before { grid-area: Before; }
+    .item2 { grid-area: item2; }
+    .item3 { grid-area: item3; }
+    .Eastern { grid-area: Eastern; }
+    .Western { grid-area: Western; }
+    .Beyond { grid-area: Beyond; }
+    .More { grid-area: More; }
+    .item8 { grid-area: item8; }
+    .item9 { grid-area: item9; }
+
+    .wrapper {
+      max-width: 1800px;
+      margin: 0px auto;
+      display: grid;
+      grid-template-columns: auto auto auto;
+      grid-template-rows: 1fr 5fr 2fr;
+      grid-template-areas:
+        'Before Before Before'
+        'Eastern Western Beyond'
+        'More More More';
+      gap: 10px;
+      padding: 10px;
+    }
+    
+    /* Use display:none; to hide unneeded divs*/
+    .item2{display:none;}
+    .item3{display:none;}
+    .item8{display:none;}
+    .item9{display:none;}
+  }
+</style>
 </head>
 <body style="background-color: seashell;">
    <nav class="primary-menu">
@@ -16,6 +49,7 @@
      </ul>
    </nav>
   <h1>What To Do</h1>
+  <div class="wrapper">
    <article class="Before">
     <h3>Before you start your adventure...</h3>
       <p>...familiarize yourself with Leave No Trace principles to minimize your own impact on the park. Also, keep in mind that unlike many other national parks there aren’t always hard boundaries between the park and private property. When it comes to Mount Desert Island’s local communities, be patient and respectful.</p>
@@ -66,7 +100,7 @@
         <p>It’s an enticing experience but if you don’t already have experience paddling on the open ocean, start out with a class or a guided paddle with one of the area’s many local outfitters. The water temperatures are cold, the low 50s Fahrenheit at the warmest, and fog is a near constant possibility, so you need to know what you’re doing before you hit the water. Always check the tide and weather forecasts and be mindful of you own condition, in addition to changes in the weather and the waves. The difficulty of every sea kayaking trip depends on the weather conditions.</p>
         <p>For a relatively sheltered paddle in shallow waters try the Mount Desert Narrows, the body of water that separates Mount Desert Island from the mainland. The uninhabited islands, mud flats, and salt marshes are haven for wildlife like harbor porpoises, great blue herons, and bald eagles. Since the waters are so shallow, plan your trip during high tide to maximize the area you can explore. Advanced sea kayakers can also explore the islands off MDI, including the Porcupine Islands and the Cranberry Islands. There is heavy boat traffic around the islands so avoid heading there when it’s foggy. You can also stop by the islands themselves to get out and explore. You can also paddle in Somes Sound and Frenchman Bay.</p>
     </article>
-    
+   </div> 
   <form class="form" method="post" action="https://gophp.w3spaces.com/contactA.php">
   <label>Please enter your email address:</label><br><br>
 
