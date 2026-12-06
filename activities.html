@@ -32,30 +32,6 @@
       padding: 10px;
     }
   }
-  @media (min-width: 600px) {
-    .Before { grid-area: Before; }
-    .item2 { grid-area: item2; }
-    .Eastern { grid-area: Eastern; }
-    .Western { grid-area: Western; }
-    .Beyond { grid-area: Beyond; }
-    .More { grid-area: More; }
-
-    .wrapper {
-      max-width: 767px;
-      margin: 0px auto;
-      display: grid;
-      grid-template-columns: auto auto ;
-      grid-template-rows: 1fr 4fr 4fr;
-      grid-template-areas:
-        'Before Before'
-        'Eastern Western'
-        'Beyond More';
-      gap: 10px;
-      padding: 10px;
-    }
-    /* Use display:none; to hide unneeded divs*/
-    .item2{display:none;}
-  }
 </style>
 </head>
 <body style="background-color: seashell;">
