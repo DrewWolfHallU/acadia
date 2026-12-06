@@ -7,6 +7,32 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="imageStyle.css">
   <style>
+ @media (min-width: 601px) {
+    .When { grid-area: When; }
+    .item2 { grid-area: item2; }
+    .Season { grid-area: Season; }
+    .Getting { grid-area: Getting; }
+    .item5 { grid-area: item5; }
+    .Accom { grid-area: Accom; }
+
+    .wrapper {
+      max-width: 991px;
+      margin: 0px auto;
+      display: grid;
+      grid-template-columns: auto auto auto;
+      grid-template-rows: 1fr 2fr 2fr;
+      grid-template-areas:
+        'When When'
+        'Season Getting'
+        'Season Accom';
+      gap: 10px;
+      padding: 10px;
+    }
+     /* Use display:none; to hide unneeded divs*/
+    .item2{display:none;}
+    .item5{display:none;}
+    }
+
     @media (min-width: 992px) {
     .When { grid-area: When; }
     .item2 { grid-area: item2; }
