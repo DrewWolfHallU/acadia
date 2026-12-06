@@ -7,10 +7,12 @@ h1 {
  h2 {
     color: rgb(4, 18, 6);
     font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
  }
  h3 {
     color: #ebe5cb;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: left;
  }
  p {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
@@ -164,22 +166,22 @@ input[type=reset] {
     height: auto;}
 
 .Parkinfall{
-   float: right;
-   margin-left: 10px;
+   float: none;
+   margin: 10px;
    padding: 5px;
    max-width: 100%;
    height: auto;}
 
 .EarlyArtist{
-   float: right;
-   margin-left: 10px;
+   float: none;
+   margin: 10px;
    padding: 5px;
    max-width: 100%;
    height: auto;}
 
 .Foliage{
-   float: right;
-   margin-left: 10px;
+   float: none;
+   margin: 10px;
    padding: 5px;
    max-width: 100%;
    height: auto;}
@@ -199,8 +201,8 @@ input[type=reset] {
    height: auto;}
 
 .Camper{
-   float: left;
-   margin-right: 10px;
+   float: none;
+   margin: 10px;
    padding: 5px;
    max-width: 100%;
    height: auto;}
