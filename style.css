@@ -59,17 +59,6 @@ nav.primary-menu{
  color: #9388d9ff;
 }
 
-@media screen and (max-width: 600px) {
-   .topnav a{
-      float: none;
-      display: block;
-      text-align: left;
-   }
-   .topnav-left{
-      float: none
-   }
-   
-}
 .banner {
     max-width: 100%;
     height: auto;
