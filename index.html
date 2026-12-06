@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7,6 +7,37 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="imageStyle.css">
 </head>
+<style>
+    .Intro { grid-area: Intro; }
+    .item2 { grid-area: item2; }
+    .item3 { grid-area: item3; }
+    .MeetAcadia { grid-area: MeetAcadia; }
+    .PeopledPlace { grid-area: PeopledPlace; }
+    .Becoming { grid-area: Becoming; }
+    .MeetAcadia { grid-area: MeetAcadia; }
+    .PeopledPlace { grid-area: PeopledPlace; }
+    .Becoming { grid-area: Becoming; }
+
+    .wrapper {
+      max-width: 1800px;
+      margin: 0px auto;
+      display: grid;
+      grid-template-columns: auto auto auto;
+      grid-template-rows: 1fr 4fr 4fr;
+      grid-template-areas:
+        'Intro Intro Intro'
+        'MeetAcadia PeopledPlace Becoming'
+        'MeetAcadia PeopledPlace Becoming';
+      gap: 10px;
+      padding: 10px;
+    }
+    
+    /* Use display:none; to hide unneeded divs*/
+    .item2{display:none;}
+    .item3{display:none;}
+    .item8{display:none;}
+    .item9{display:none;}
+</style>
 <body style="background-color: seashell;">
    <nav class="primary-menu">
      <ul>
@@ -16,27 +47,28 @@
      </ul>
    </nav>
   <h1>Acadia National Park - Maine</h1>
+   <div class="wrapper">
+   <div class="Intro">
    <img class="Acadianational" src="images/acadiabanner.jpg" alt= "Picture of sunset over Schoodic Point" width="300px" height="180px"> 
-   <article>
    <p>Acadia National Park protects the natural beauty of the highest rocky headlands along the Atlantic coastline of the United States, an abundance of habitats, and a rich cultural heritage. At 4 million visits a year, it's one of the top 10 most-visited national parks in the United States. Visitors enjoy 27 miles of historic motor roads, 158 miles of hiking trails, and 45 miles of carriage roads.</p>
-   </article>  
-   <article class="MeetAcadia">
+   </div>  
+   <div class="MeetAcadia">
    <h2>Meet Acadia</h2>
    <p>Almost all of Acadia National Park sits on Mount Desert Island (MDI) and skirts the edges of island communities Bar Harbor, Southwest Harbor, Northeast Harbor, and Mount Desert. The park’s protected lands also extend onto Schoodic Peninsula across Frenchman Bay to the east and several outer islands to the south, including Isle au Haut and the Cranberry Islands.</p>
    <p>The MDI portion of the park is divided in two: the east side and west side. The eastern side is nestled between Somes Sound to the west and Frenchman Bay to the east. All the most popular attractions are concentrated there, so it is by far the busiest part of the park. Twenty-seven-mile Park Loop Road is the main drag. It’s a 3 to 4 hour drive that winds along the coastline, delivering near constant knockout ocean views and passing almost all the tourist hotspots.</p>
    <img class="Parkinfall" src="images/parkinfall.jpg" alt="Scenic view of park with Bay Harbor in the background" width="400px" height="240px">
    <p>The main attractions on the east side are the extensive carriage road system, the island’s highest peak (Cadillac Mountain), and only two sandy beaches (oceanfront Sand Beach and Echo Lake Beach), along with the most popular hiking trails and first-rate popovers at Jordan Pond House. It’s the most visited part of the park for a reason, but it’s not the only way to experience Acadia.</p>
    <p>The west side of the park is known as “the quiet side” since it receives significantly fewer visitors. There are no carriage roads so bikers will be less spoiled; aside from that, it’s nearly identical to the east side. The hiking trails pass through the same lush forest onto open ridgelines and rugged peaks, but the lower foot traffic makes them feel more untamed. The coastline is a hair less spectacular, but it more than makes up for it when you have the whole view to yourself.</p>
-  </article>
-  <article class="PeopledPlace">
+   </div>
+  <div class="PeopledPlace">
    <h2>A Peopled Place</h2>
     <p>The place we now call Acadia National Park has been peopled for more than 12,000 years. The stories of this place are weaved throughout the land and sea. They start in the past and thread through today into tomorrow. Native American peoples have inhabited the land we now call Maine since time immemorial. Today people from the four tribes—the Maliseet, Micmac, Passamaquoddy and Penobscot—collectively known as the Wabanaki, or “People of the Dawnland” live throughout the state of Maine. Tribal governments have a government-to-government relationship with Acadia National Park.</p>
     <img class="Peopledlands" src="images/peopledlands.jpg" alt="Painting of Wabanaki people fishing and living on the coast" width="300px" height="180px">
     <p>Generations ago, Wabanaki people traveled here overland and in seaworthy birchbark canoes. Setting up temporary camps near places like Somes Sound, they hunted, fished, gathered berries, harvested clams, and traded with other Wabanaki. Some called Mount Desert Island “Pemetic,” meaning “range of mountains.” This 'naming' was documented by the Wabanaki people guiding French colonizer Samuel de Champlain who first came to Mount Desert Island in 1604. Confronted with attempts to displace and erase them by European colonizers starting in the 1500s, Wabanaki people resisted and remained resilient. They shaped the history of their people and the place we now call Acadia National Park in the face of the colonial onslaught of guns, disease, and attempted genocide.</p>
     <p>As European immigrants settled across the archipelago, the sea provided their main means of travel. Coastal communities relied first on the sail and later steam to navigate from island to island for essential resources. Across the coast of Maine, lighthouses began to guide ships to safe harbor as early as the 1850s. Learning first from Wabanaki guides, European settlers later developed their own ways of lobstering and fishing to sustain their communities in this harsh environment. From Bass Harbor Head Light Station to the Schoodic Penninsula and outer islands, life here is still largely dependent upon the sea.</p>
     <p>Wabanaki people have lived and continue to live off the land we now call Acadia National Park since time immemorial. In addition to the abundance and transportation provided by the sea, the land provided moose, bear, beaver and other precious resources for food and clothing. The ash tree, sacred to the Wabanaki people, grew in abundance in this area and, in addition to other plant gathering, remains an essential connection between Wabanaki people and the land. Throughout time, Wabanaki people have created and used objects such as porcupine quill bakets and birch bark canoes. By 1820, farming and lumbering vied with fishing and shipbuilding as the major occupations. Settlers converted hundreds of acres of trees into wood products ranging from schooners and barns to baby cribs and hand tools. Farmers harvested wheat, rye, corn, and potatoes.</p>
-  </article>
-  <article class="Becoming">
+  </div>
+  <div class="Becoming">
     <h2>Becoming a National Park</h2>
     <p>This place has been known by many names through time; sometimes multiple different names at the same time. Pemetic. Sieur de Monts. Lafayette. Acadia. Since time immemorial it has been the Wabanaki homeland and it always will be. The living cultures surrounding what is now known as Acadia National Park have worked the land and worked the waters for generations.</p>
     <img class="EarlyArtist" src="images/earlyartists.jpg" alt="Drawing of man overlooking Mount Desert Island" width="400px" height="240px">
@@ -44,7 +76,8 @@
     <p>Undaunted by crude accommodations and simple food, these tourists sought out local fishermen and farmers to put them up for a modest fee. Summer after summer, the 'rusticators' returned to renew friendships with local islanders and, most of all, to savor the fresh salt air, beautiful scenery, and relaxed pace. Soon the villagers' cottages and fishermen's huts filled to overflowing, and by 1880, 30 hotels competed for vacationers' dollars. Tourism was becoming the major industry. Wabanaki people, resilient in the face attempted genocide, adapted and marketed basketry and other crafts to tourists as they continued to be pushed off of their native land by the growing European population.</p>
     <p>After the colonization of Mount Desert Island and the subsequent settlers were joined by rusticators (wealthy summer residents and tourists), the communities of Mount Desert Island (MDI) and the surrounding area grew. The increased in tourist presence and large summer residences put pressure on the island infrastructure. In the late 1800s, various summer and year-round residents formed civic groups to manage the development. Their concerns ranged from sanitation and cultural events to the building of hiking trails.</p>
     <p>Prominent members Charles W. Eliot and George B. Dorr joined philanthropist and summer resident John D. Rockefeller in pursuing national park status, and in 1916, presented 5,000 acres to the American people in the form of a national monument, penned into existence by President Woodrow Wilson. Dorr presented 5,000 acres of land to the federal government, and in 1916 President Wilson announced the creation of Sieur de Monts National Monument. More property was acquired and Dorr continued efforts to obtain full national park status for the monument. In 1919, President Wilson signed the act establishing Lafayette National Park and Dorr became the first park superintendent. Congress authorized the National Park Service to accept a donation of land on the Schoodic Peninsula in 1929 when the park’s current name, Acadia National Park, was adopted.</p>
-  </article>
+  </div>
+  </div>
   <div class="media">
   <iframe title="Video Embed" src="https://www.nps.gov/media/video/embed.htm?id=3C72D367-1AF1-4D3F-8719-EF841CDBBEF8" width="600" height="380" frameborder="0" scrolling="auto" allowfullscreen></iframe>
   </div>
