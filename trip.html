@@ -39,6 +39,31 @@
     .item8{display:none;}
     .item9{display:none;}
   }
+  @media (min-width: 600px) {
+    .When { grid-area: When; }
+    .item2 { grid-area: item2; }
+    .Season { grid-area: Season; }
+    .item4 { grid-area: item4; }
+    .Getting { grid-area: Getting; }
+    .Accom { grid-area: Accom; }
+
+    .wrapper {
+      max-width: 991px;
+      margin: 0px auto;
+      display: grid;
+      grid-template-columns: auto auto ;
+      grid-template-rows: 1fr 4fr 2fr;
+      grid-template-areas:
+        'When When'
+        'Season Season'
+        'Getting Accom';
+      gap: 10px;
+      padding: 10px;
+    }
+    /* Use display:none; to hide unneeded divs*/
+    .item2{display:none;}
+    .item4{display:none}
+  }
 </style>
 </head>
 <body style="background-color: seashell;">
