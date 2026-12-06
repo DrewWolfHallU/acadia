@@ -29,8 +29,8 @@ h1 {
     }
 
 .bg-img {
-   background-image: url(images/acadiabanner.jpg);
-   min-height: 380px;
+   background-image: url(images/SchoodicPen.jpg);
+   min-height: 240px;
    background-position:center;
    background-repeat:no-repeat;
    background-size: cover;
