@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="imageStyle.css">
   <style>
-     @media (min-width: 768px) {
+     @media (min-width: 900px) {
     .Intro { grid-area: Intro; }
     .item2 { grid-area: item2; }
     .item3 { grid-area: item3; }
@@ -38,31 +38,21 @@
     .item8{display:none;}
     .item9{display:none;}
   }
-   @media (min-width: 600px) {
-    .Intro { grid-area: Intro; }
-    .item2 { grid-area: item2; }
-    .MeetAcadia { grid-area: MeetAcadia; }
-    .PeopledPlace { grid-area: PeopledPlace; }
-    .Becoming { grid-area: Becoming; }
-    .item6 { grid-area: item6; }
-
-    .wrapper {
-      max-width: 767px;
-      margin: 0px auto;
-      display: grid;
-      grid-template-columns: auto auto ;
-      grid-template-rows: 1fr 4fr 2fr;
+   @media (max-width: 900px) {
+      .grid {
+      grid-template-columns: auto auto;
+      grid-template-rows: 1fr 3fr 1fr;
       grid-template-areas:
         'Intro Intro'
-        'MeetAcadia PeopledPlace'
-        'Becoming Becoming';
-      gap: 10px;
-      padding: 10px;
-    }
-    /* Use display:none; to hide unneeded divs*/
-    .item2{display:none;}
-    .item6{display:none}
+        'Meet Acadia PeopledPlace'
+        'Becmoming Becoming'
   }
+}
+  @media (max-width: 600px) {
+   .grid {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </head>
 <body style="background-color: seashell;">
