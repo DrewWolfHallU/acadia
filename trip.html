@@ -7,6 +7,37 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="imageStyle.css">
 </head>
+<style>
+    .When { grid-area: When; }
+    .item2 { grid-area: item2; }
+    .item3 { grid-area: item3; }
+    .Season { grid-area: Season; }
+    .Getting { grid-area: Getting; }
+    .Accom { grid-area: Accom; }
+    .Season { grid-area: Season; }
+    .Getting { grid-area: Getting; }
+    .Accom { grid-area: Accom; }
+
+    .wrapper {
+      max-width: 1800px;
+      margin: 0px auto;
+      display: grid;
+      grid-template-columns: auto auto auto;
+      grid-template-rows: 1fr 5fr 5fr;
+      grid-template-areas:
+        'When When When'
+        'Season Getting Accom'
+        'Season Getting Accom';
+      gap: 10px;
+      padding: 10px;
+    }
+    
+    /* Use display:none; to hide unneeded divs*/
+    .item2{display:none;}
+    .item3{display:none;}
+    .item8{display:none;}
+    .item9{display:none;}
+</style>
 <body style="background-color: seashell;">
    <nav class="primary-menu">
      <ul>
@@ -18,15 +49,17 @@
   <h1>Plan Your Trip</h1>
   <article class="When">
     <h2>When to Visit</h2>
-    <img class="Foliage" src="images/foliage.jpg" alt="Picture of fall foliage in park" width="300px" height="180px">   
     <p>Acadia experiences all four seasons and is worth a visit any time of year. The landscape is astonishingly dynamic as it’s colors and mood shift with the passing seasons and recreation opportunities never run out. Here are some tips to get the most out of your trip whenever you visit.</p>
-      <h3>Spring</h3>
+  </article> 
+    <article class="Season"></article> 
+    <h3>Spring</h3>
         <p>If you’re packing for a spring trip, you’ll need to prepare for just about anything. Temperatures range from the 30s to the 70s Fahrenheit. It may be warm and sunny one day then spitting snow and ice the next. It’s also windy and depending on the weather, muddy.</p>
         <p>There is a sweet spot in mid- to late-April, when Park Loop Road reopens but the crowds have yet to arrive.  Just keep in mind that the surrounding towns don’t fully reopen until Memorial Day weekend so lodging and food options will still be limited.</p>
       <h3>Summer</h3>
         <p>Be prepared for traffic during Acadia’s busiest season, particularly on holiday weekends when Park Loop Road is mired in gridlock and parking is scarce. If you’re driving, make sure you have a full tank of gas since there are no service stations in the park itself. You can buy your park entrance pass in advance to beat the crowds at the entrance.</p>
         <p>To hit popular trails and landmarks but avoid the crowds, arrive before 8 a.m. or after 5 p.m. Take a spin down Park Loop Road first thing in the morning to see scenic Otter Point, Sand Beach, and Thunder Hole, a natural inlet that sees big wave action. Then spend the day hiking, paddling, or biking. The lunch rush at Jordan Pond House is as famous as its popovers, so go later the day.</p>
         <p>The coastal climate usually keeps temperatures pretty mild, but they can range between 45 degrees Fahrenheit at night and as high as 90 degrees on the hottest days. Be sure to pack appropriately. There’s also more fog, mist, and haze than other times of the year.</p>
+          <img class="Foliage" src="images/foliage.jpg" alt="Picture of fall foliage in park" width="300px" height="180px">   
       <h3>Fall</h3>
         <p>It’s less crowded. It’s less hot. There are fewer bugs. It’s just about as perfect as perfect gets. The air is crystal clear, so at night you’ll find some of the best stargazing in the east and during the day every vista stretches even further. On the clearest days you can see Mount Katahdin, the northern terminus of the Appalachian Trail, from the summit of Cadillac Mountain.</p>
         <p>By mid-October the fall foliage peaks and becomes the star of the show. Then, heavily forested trails reveal stunning views as the leaves drop. Coasting above the drama of the changing leaves are millions of songbirds and raptors following migration routes from Canada further south to the Caribbean and Central and South America. Acadia becomes a birder’s paradise.</p>
